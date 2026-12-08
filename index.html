@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10291d">
+  <meta name="description" content="Discover luxury furnished shortlet apartments with K-Trine Apartments in Lagos.">
+  <title>K-Trine Apartments | Luxury Shortlets in Lagos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header" id="header">
+  <a href="#" class="logo">
+    <span class="logo-icon">⌂</span>
+    <span>K-TRINE <small>APARTMENTS</small></span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+  <nav class="nav" id="nav">
+    <a href="#home">Home</a>
+    <a href="#apartments">Apartments</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#booking" class="nav-book">Book a Stay ↗</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <span class="eyebrow">WELCOME TO K-TRINE APARTMENTS</span>
+
+    <h1>Your Comfort.<br>
+      <span>Your Private Escape.</span>
+    </h1>
+
+    <p>Experience luxury, privacy and exceptional comfort in our beautifully furnished shortlet apartments across Lagos.</p>
+
+    <div class="hero-actions">
+      <a href="#apartments" class="btn btn-gold">Explore Apartments ↗</a>
+      <a href="https://wa.me/2349019178779" class="btn btn-outline">WhatsApp Us</a>
+    </div>
+  </div>
+
+  <div class="hero-bottom">
+    <span>Luxury Living</span>
+    <span>Comfort & Privacy</span>
+    <span>Premium Locations</span>
+  </div>
+</section>
+
+<!-- BOOKING SEARCH -->
+<section class="booking-wrap" id="booking">
+  <form class="booking-bar" id="bookingForm">
+    <div class="booking-field">
+      <label for="checkin">CHECK-IN</label>
+      <input type="date" id="checkin" required>
+    </div>
+
+    <div class="booking-field">
+      <label for="checkout">CHECK-OUT</label>
+      <input type="date" id="checkout" required>
+    </div>
+
+    <div class="booking-field">
+      <label for="guests">GUESTS</label>
+      <select id="guests">
+        <option>1 Guest</option>
+        <option>2 Guests</option>
+        <option>3 Guests</option>
+        <option>4 Guests</option>
+        <option>5+ Guests</option>
+      </select>
+    </div>
+
+    <button type="submit" class="btn btn-gold search-btn">Find a Stay →</button>
+  </form>
+</section>
+
+<!-- APARTMENTS -->
+<section class="section apartments-section" id="apartments">
+  <div class="section-heading">
+    <span class="eyebrow">FIND YOUR PERFECT STAY</span>
+    <h2>Our Luxury Apartments</h2>
+    <p>Beautiful spaces. Exceptional experiences. A place to call home.</p>
+  </div>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">All Apartments</button>
+    <button class="filter-btn" data-filter="duplex">Duplex</button>
+    <button class="filter-btn" data-filter="2-bedroom">2 Bedroom</button>
+    <button class="filter-btn" data-filter="1-bedroom">1 Bedroom</button>
+  </div>
+
+  <div class="apartment-grid">
+
+    <article class="apartment-card" data-category="duplex">
+      <div class="apartment-image">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Luxury duplex apartment">
+        <span class="image-tag">PREMIUM STAY</span>
+        <button class="favorite-btn" aria-label="Add to favourites">♡</button>
+      </div>
+      <div class="apartment-info">
+        <span class="location">📍 GRA Ikeja, Lagos</span>
+        <h3>4-Bedroom Luxury Duplex</h3>
+        <div class="apartment-meta">
+          <span>🛏 4 Bedrooms</span>
+          <span>🚿 4 Bathrooms</span>
+        </div>
+        <div class="card-bottom">
+          <span>Swimming Pool</span>
+          <button class="view-btn" data-apartment="0">View Details ↗</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="apartment-card" data-category="2-bedroom">
+      <div class="apartment-image">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="Luxury two bedroom apartment">
+        <span class="image-tag">POPULAR</span>
+        <button class="favorite-btn" aria-label="Add to favourites">♡</button>
+      </div>
+      <div class="apartment-info">
+        <span class="location">📍 Aguda, Surulere</span>
+        <h3>2-Bedroom Luxury Apartment</h3>
+        <div class="apartment-meta">
+          <span>🛏 2 Bedrooms</span>
+          <span>🚿 2 Bathrooms</span>
+        </div>
+        <div class="card-bottom">
+          <span>Fully Furnished</span>
+          <button class="view-btn" data-apartment="1">View Details ↗</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="apartment-card" data-category="2-bedroom">
+      <div class="apartment-image">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85" alt="Modern shortlet apartment">
+        <span class="image-tag">LUXURY COMFORT</span>
+        <button class="favorite-btn" aria-label="Add to favourites">♡</button>
+      </div>
+      <div class="apartment-info">
+        <span class="location">📍 Oslo Way, Lagos</span>
+        <h3>2-Bedroom Shortlet</h3>
+        <div class="apartment-meta">
+          <span>🛏 2 Bedrooms</span>
+          <span>🚿 2 Bathrooms</span>
+        </div>
+        <div class="card-bottom">
+          <span>Modern Interior</span>
+          <button class="view-btn" data-apartment="2">View Details ↗</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery-section" id="gallery">
+  <div class="section-heading">
+    <span class="eyebrow">A LOOK INSIDE</span>
+    <h2>Experience the Beauty</h2>
+    <p>Explore the spaces designed around your comfort.</p>
+  </div>
+
+  <div class="gallery-grid">
+    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Luxury living room" class="gallery-img">
+    <img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=1000&q=85" alt="Elegant apartment interior" class="gallery-img">
+    <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1000&q=85" alt="Modern living space" class="gallery-img">
+    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85" alt="Beautiful apartment interior" class="gallery-img">
+    <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85" alt="Luxury lounge" class="gallery-img">
+    <img src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1000&q=85" alt="Premium apartment" class="gallery-img">
+  </div>
+</section>
+
+<!-- AMENITIES -->
+<section class="amenities">
+  <div class="amenity"><span>⌁</span><strong>Free Wi-Fi</strong></div>
+  <div class="amenity"><span>▣</span><strong>Fully Furnished</strong></div>
+  <div class="amenity"><span>✧</span><strong>Modern Comfort</strong></div>
+  <div class="amenity"><span>⌖</span><strong>Prime Locations</strong></div>
+  <div class="amenity"><span>◷</span><strong>Easy Booking</strong></div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+  <div class="about-image">
+    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85" alt="K-Trine luxury apartment">
+    <div class="about-stamp">YOUR COMFORT<br>IS OUR PRIORITY</div>
+  </div>
+
+  <div class="about-content">
+    <span class="eyebrow">ABOUT K-TRINE</span>
+    <h2>More Than a Stay.<br><span>A Beautiful Experience.</span></h2>
+    <p>At K-Trine Apartments, we believe every stay should feel special. We provide beautifully furnished shortlet apartments designed to give you comfort, privacy and peace of mind.</p>
+    <p>Whether you're travelling, relaxing or spending quality time with loved ones, we have a space for you.</p>
+    <a href="https://wa.me/2349019178779" class="btn btn-gold">Discover Your Stay ↗</a>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section why-section">
+  <div class="section-heading">
+    <span class="eyebrow">THE K-TRINE DIFFERENCE</span>
+    <h2>Why Choose K-Trine?</h2>
+    <p>Every detail is designed to make your stay memorable.</p>
+  </div>
+
+  <div class="why-grid">
+    <div class="why-card"><span>♧</span><h3>Luxury & Comfort</h3><p>Beautifully furnished spaces for a relaxing experience.</p></div>
+    <div class="why-card"><span>◇</span><h3>Privacy & Security</h3><p>Enjoy a peaceful and comfortable environment.</p></div>
+    <div class="why-card"><span>♡</span><h3>Guest Satisfaction</h3><p>We put your comfort and experience first.</p></div>
+    <div class="why-card"><span>⌖</span><h3>Prime Locations</h3><p>Convenient apartment locations across Lagos.</p></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonial-section">
+  <div class="section-heading">
+    <span class="eyebrow">GUEST EXPERIENCES</span>
+    <h2>What Our Guests Say</h2>
+  </div>
+
+  <div class="testimonial-grid">
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"A beautiful apartment with a very comfortable environment. I enjoyed my stay!"</p>
+      <strong>Happy Guest</strong>
+      <span>Verified Guest Experience</span>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"The apartment was lovely, clean and exactly what I needed for my stay."</p>
+      <strong>Happy Guest</strong>
+      <span>Verified Guest Experience</span>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"Great atmosphere, lovely interiors and a comfortable place to relax."</p>
+      <strong>Happy Guest</strong>
+      <span>Verified Guest Experience</span>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq-section">
+  <div class="section-heading">
+    <span class="eyebrow">NEED TO KNOW?</span>
+    <h2>Frequently Asked Questions</h2>
+  </div>
+
+  <div class="faq-list">
+    <details><summary>How can I book an apartment?</summary><p>Contact us through WhatsApp to check availability and arrange your booking.</p></details>
+    <details><summary>Do you offer short and long stays?</summary><p>Contact our team to discuss your preferred stay duration.</p></details>
+    <details><summary>Are the apartments fully furnished?</summary><p>Our featured apartments are presented as furnished shortlet spaces. Contact us for specific amenities.</p></details>
+    <details><summary>How can I confirm availability?</summary><p>Send us your preferred dates through WhatsApp for confirmation.</p></details>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div>
+    <span class="eyebrow">YOUR NEXT ESCAPE STARTS HERE</span>
+    <h2>Ready for a Luxurious Stay?</h2>
+    <p>Let us help you find your perfect apartment.</p>
+  </div>
+  <a href="https://wa.me/2349019178779" class="btn btn-gold">Chat With Us on WhatsApp ↗</a>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer" id="contact">
+  <div class="footer-main">
+    <div class="footer-brand">
+      <a href="#" class="logo footer-logo">
+        <span class="logo-icon">⌂</span>
+        <span>K-TRINE <small>APARTMENTS</small></span>
+      </a>
+      <p>Your comfort. Your private escape.</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#apartments">Apartments</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About Us</a>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Get In Touch</h3>
+      <p>📍 Lagos, Nigeria</p>
+      <a href="tel:09019178779">☎ 09019178779</a>
+      <a href="https://wa.me/2349019178779">WhatsApp Us</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> K-Trine Apartments. All Rights Reserved.</p>
+    <span>Luxury • Comfort • Trust</span>
+  </div>
+</footer>
+
+<!-- APARTMENT DETAILS MODAL -->
+<div class="modal" id="apartmentModal">
+  <div class="modal-content">
+    <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+    <img src="" alt="Apartment interior" id="modalImage">
+    <div class="modal-text">
+      <span class="eyebrow">EXPLORE K-TRINE</span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalLocation"></p>
+      <p id="modalDescription"></p>
+      <a href="#" id="modalBook" class="btn btn-gold">Book This Apartment ↗</a>
+    </div>
+  </div>
+</div>
+
+<!-- GALLERY LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button id="lightboxClose" aria-label="Close gallery">×</button>
+  <img src="" alt="Gallery preview" id="lightboxImage">
+</div>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/2349019178779" class="floating-whatsapp" aria-label="Chat on WhatsApp">✆</a>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
